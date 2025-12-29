@@ -1,0 +1,24 @@
+{
+	"root": false,
+	"extends": ["@repo/biome-config/base"],
+	"files": {
+		"includes": ["src/**", "!src/routeTree.gen.ts"]
+	},
+	"css": {
+		"parser": {
+			"tailwindDirectives": true
+		}
+	},
+	"overrides": [
+		{
+			"includes": ["**/*.css"],
+			"linter": {
+				"rules": {
+					"suspicious": {
+						"noUnknownAtRules": "off"
+					}
+				}
+			}
+		}
+	]
+}
